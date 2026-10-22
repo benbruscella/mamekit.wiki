@@ -1,0 +1,361 @@
+# Arcade Games Checklist (358 total)
+
+- [ ] 1941
+- [x] 1942
+- [ ] 1943
+- [ ] 1944: The Loop Master
+- [ ] 19XX: The War Against Destiny
+- [ ] 2 on 2 Open Ice Challenge
+- [ ] 720°
+- [ ] A.P.B.
+- [ ] Aero Fighters
+- [ ] Aero Fighters 2
+- [ ] After Burner II
+- [ ] Alien Storm
+- [ ] Alien vs. Predator
+- [ ] Alpine Racer
+- [ ] Alpine Ski
+- [ ] Altered Beast
+- [ ] Amidar
+- [ ] Arabian
+- [x] Arkanoid
+- [ ] Armed Police Batrider
+- [ ] Armored Warriors
+- [ ] Assault
+- [ ] Asterix
+- [x] Asteroids
+- [ ] Ataxx
+- [ ] Bagman
+- [x] Bank Panic
+- [ ] Baseball Stars 2
+- [ ] Batsugun
+- [ ] Battle Circuit
+- [ ] Battle Flip Shot
+- [ ] Battle Garegga
+- [ ] Battletoads
+- [x] Battlezone
+- [x] Berzerk
+- [ ] Bionic Commando
+- [ ] Black Tiger
+- [ ] Black Widow
+- [ ] Blades of Steel
+- [ ] Blazing Star
+- [ ] Block Out
+- [x] Bomb Jack
+- [ ] Boogie Wings
+- [ ] Bosconian
+- [ ] Boulder Dash
+- [ ] Breakout
+- [x] Bubble Bobble
+- [ ] Bubble Memories
+- [ ] Bubble Symphony
+- [ ] Bull Fight
+- [x] Bump ’n’ Jump
+- [x] BurgerTime
+- [ ] Bust-A-Move 2
+- [ ] Cadash
+- [ ] Cadillacs and Dinosaurs
+- [ ] Cannon Dancer
+- [ ] Captain Commando
+- [x] Carnival
+- [x] Centipede
+- [ ] Championship Sprint
+- [ ] Chase H.Q.
+- [ ] Choplifter
+- [ ] Circus Charlie
+- [ ] Clean Sweep [1974]
+- [x] Commando
+- [x] Congo Bongo
+- [ ] Contra
+- [x] Cosmic Avenger
+- [ ] Cotton II
+- [ ] Cowboys of Moo Mesa
+- [ ] Crack Down
+- [ ] Crazy Climber
+- [ ] Crazy Taxi
+- [ ] Cruis’n USA
+- [ ] Cruis’n World
+- [x] Crush Roller
+- [ ] Crystal Castles
+- [ ] Darius
+- [ ] Darius Gaiden
+- [ ] Darkstalkers
+- [ ] Darwin 4078
+- [ ] Daytona USA
+- [ ] Dead Connection
+- [x] Defender
+- [ ] Diamond Run
+- [x] Dig Dug
+- [ ] Dig Dug II
+- [ ] Discs of Tron
+- [ ] DoDonPachi
+- [ ] Dogyuun
+- [x] Donkey Kong
+- [ ] Donkey Kong 3
+- [x] Donkey Kong Jr.
+- [ ] DonPachi
+- [x] Double Dragon
+- [ ] Double Dragon II
+- [ ] Dragon’s Lair
+- [ ] Dungeons & Dragons: Shadow over Mystara
+- [ ] Dungeons & Dragons: Tower of Doom
+- [x] Elevator Action
+- [ ] Elevator Action Returns
+- [ ] Espgaluda
+- [ ] Fantasy Zone
+- [ ] Fatal Fury
+- [ ] Fatal Fury Special
+- [x] Final Fight
+- [ ] Fire Shark
+- [ ] Flying Shark
+- [ ] Food Fight
+- [ ] Frenzy
+- [x] Frisky Tom
+- [x] Frogger
+- [ ] Front Line
+- [ ] G-Darius
+- [x] Galaga
+- [ ] Galaga 88
+- [x] Galaxian
+- [ ] Gaplus
+- [ ] Garou: Mark of the Wolves
+- [x] Gauntlet
+- [ ] Gauntlet II
+- [ ] Gauntlet Legends
+- [x] Ghosts ’n Goblins
+- [x] Ghouls ’n Ghosts
+- [ ] Golden Axe
+- [ ] Golden Axe: Revenge of Death Adder
+- [ ] Gorf
+- [ ] Gradius
+- [ ] Gradius II
+- [ ] Gradius III
+- [ ] Gravitar
+- [ ] Great 1000 Mile Rally
+- [x] Green Beret / Rush'n Attack
+- [ ] Gun Fight [1975]
+- [x] Gun.Smoke
+- [ ] Gunbird
+- [ ] Gunbird 2
+- [ ] Gundhara
+- [ ] Gunforce 2
+- [ ] Gyrodine
+- [x] Gyruss
+- [ ] Hang-On
+- [ ] Hydro Thunder
+- [ ] Hyper Athlete
+- [x] Hyper Sports
+- [ ] I, Robot
+- [ ] Ikari Warriors
+- [ ] Ikaruga
+- [ ] In the Hunt
+- [ ] Ivan “Ironman” Stewart’s Super Off Road
+- [ ] JoJo’s Bizarre Adventure
+- [x] Joust
+- [x] Jungle King / Jungle Hunt
+- [x] Jump Bug
+- [x] Juno First
+- [ ] Kangaroo
+- [ ] Karate Champ
+- [ ] Ketsui
+- [ ] Kicker
+- [ ] Killer Instinct
+- [ ] King of Fighters ’97
+- [ ] King of Fighters ’98
+- [ ] King of Fighters 2002
+- [ ] Klax
+- [ ] Knights of the Round
+- [ ] Krull
+- [x] Kung-Fu Master
+- [x] Lady Bug
+- [ ] Last Resort
+- [ ] Lethal Enforcers
+- [ ] Life Force
+- [ ] Liquid Kids
+- [ ] Lucky & Wild
+- [ ] Lunar Lander
+- [ ] Magic Sword
+- [ ] Magical Drop III
+- [ ] Magician Lord
+- [ ] Major Havoc
+- [ ] Mappy
+- [x] Marble Madness
+- [x] Mario Bros.
+- [ ] Marvel Super Heroes
+- [ ] Marvel vs. Capcom
+- [ ] Marvel vs. Capcom 2
+- [x] Mat Mania Exciting Hour
+- [x] Metal Slug
+- [ ] Metal Slug 2
+- [ ] Metal Slug X
+- [ ] Metamorphic Force
+- [ ] Millipede
+- [x] Missile Command
+- [ ] Money Puzzle Exchanger
+- [ ] Moon Cresta
+- [x] Moon Patrol
+- [x] Mortal Kombat
+- [ ] Mortal Kombat II
+- [ ] Mouse Trap
+- [x] Mr. Do!
+- [ ] Mr. Do’s Castle
+- [x] Ms. Pac-Man
+- [ ] Mushihimesama
+- [ ] Mystic Warriors
+- [ ] NBA Hangtime
+- [x] NBA Jam
+- [ ] Neo Turf Masters
+- [ ] NFL Blitz
+- [ ] Nibbler
+- [ ] Night Slashers
+- [ ] Nightmare in the Dark
+- [ ] Ninja Baseball Bat Man
+- [ ] Ninja Gaiden
+- [ ] Ninja Spirit
+- [ ] Operation Thunderbolt
+- [ ] Operation Wolf
+- [ ] Osman
+- [ ] OutRun
+- [ ] Pac-Land
+- [x] Pac-Man
+- [ ] Pang
+- [ ] Paperboy
+- [ ] Parodius Da!
+- [x] Pengo
+- [ ] Penguin-Kun Wars
+- [ ] Pepper II
+- [x] Phoenix
+- [ ] Point Blank
+- [x] Pole Position
+- [ ] Pole Position II
+- [ ] Pong [1972]
+- [ ] Pong Doubles [1973]
+- [x] Pooyan
+- [ ] Pop ’n Bounce
+- [x] Popeye
+- [ ] Progear
+- [ ] Psychic 5
+- [ ] Pulstar
+- [ ] Punch-Out!!
+- [ ] Puyo Puyo
+- [ ] Puzzle Bobble
+- [x] Q*bert
+- [x] Qix
+- [x] R-Type
+- [ ] R-Type Leo
+- [ ] Radiant Silvergun
+- [ ] Raiden
+- [ ] Raiden DX
+- [ ] Raiden II
+- [ ] Raiden Fighters
+- [ ] Rainbow Islands
+- [ ] Rally-X
+- [x] Rampage
+- [ ] Rampage World Tour
+- [ ] Rastan
+- [ ] Reactor
+- [ ] Rebound [1974]
+- [ ] Repulse
+- [ ] Rip Off
+- [ ] RoadBlasters
+- [ ] RoboCop
+- [x] Robotron: 2084
+- [x] Rock N Rope
+- [ ] Rolling Thunder
+- [ ] Rolling Thunder 2
+- [x] Rygar
+- [ ] Salamander
+- [ ] Samurai Shodown II
+- [x] Scramble
+- [ ] Sea Wolf [1976]
+- [ ] Seicross
+- [ ] Sega Rally Championship
+- [x] Shinobi
+- [ ] Shock Troopers
+- [ ] Shoot the Bull
+- [ ] Shuffleshot
+- [x] Sinistar
+- [ ] Slap Fight
+- [ ] Snow Bros.
+- [ ] Solar Assault
+- [ ] Soulcalibur
+- [ ] Space Harrier
+- [x] Space Invaders
+- [x] Space Panic
+- [ ] Space Pilot
+- [ ] Speed Race [1974]
+- [ ] Spelunker II
+- [ ] Splatterhouse
+- [ ] Sprint
+- [ ] Sprint 2
+- [x] Spy Hunter
+- [ ] Spy vs. Spy
+- [ ] Star Castle
+- [ ] Star Wars
+- [ ] Stratovox / Speak & Rescue
+- [ ] Street Fighter Alpha 2
+- [ ] Street Fighter Alpha 3
+- [x] Street Fighter II
+- [x] Street Fighter II: Champion Edition
+- [ ] Street Fighter II: Hyper Fighting
+- [ ] Street Fighter III: 3rd Strike
+- [ ] Strider
+- [ ] Super Cobra
+- [ ] Super Dodge Ball
+- [ ] Super Hang-On
+- [ ] Super Mario Bros.
+- [ ] Super Pac-Man
+- [ ] Super Space Fortress Macross
+- [ ] Super Sprint
+- [ ] Super Street Fighter II
+- [ ] Super World Stadium
+- [ ] Tapper
+- [x] Teenage Mutant Ninja Turtles
+- [ ] Teenage Mutant Ninja Turtles: Turtles in Time
+- [ ] Tekken
+- [ ] Tekken 3
+- [ ] Tempest
+- [ ] Terra Cresta
+- [ ] Tetris (Atari Arcade)
+- [ ] The NewZealand Story
+- [ ] The Punisher
+- [x] The Simpsons
+- [ ] Tiger-Heli
+- [ ] Time Crisis
+- [x] Time Pilot
+- [ ] Toki
+- [ ] Tokio
+- [ ] Tornado Baseball [1976]
+- [x] Track & Field
+- [x] Traverse USA
+- [ ] Tron
+- [ ] Truxton
+- [ ] Truxton II
+- [x] Tutankham
+- [ ] Twin Cobra
+- [ ] Ultimate Mortal Kombat 3
+- [ ] Ultimate Tennis
+- [x] Up’n Down
+- [ ] Vanguard
+- [x] Venture
+- [ ] Virtua Cop
+- [ ] Virtua Fighter
+- [ ] Virtua Racing
+- [x] Wardner
+- [ ] Western Gun [1975]
+- [ ] Wheels [1975]
+- [ ] Willow
+- [ ] Windjammers
+- [ ] Wizard of Wor
+- [x] Wonder Boy
+- [ ] WWF WrestleFest
+- [ ] X-Men Arcade
+- [ ] Xain’d Sleena
+- [ ] Xenophobe
+- [x] Xevious
+- [ ] Yie Ar Kung-Fu
+- [x] Zaxxon
+- [ ] Zero Wing
+- [x] Zig Zag
+- [ ] Zoo Keeper
+
